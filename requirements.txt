@@ -1,5 +1,13 @@
-joblib
+# Streamlit application and model inference
 streamlit
 numpy
 pandas
 scikit-learn
+joblib
+
+# Notebook development and exploratory analysis
+matplotlib
+seaborn
+scipy
+jupyter
+ipykernel
