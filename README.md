@@ -151,16 +151,9 @@ Streamlit will provide a local URL to open the application in your browser.
 
 To rerun the analysis and regenerate the model artifacts:
 
-1. Obtain the original housing dataset and place it in a local directory.
-2. Open `Capstone Project 1.ipynb`.
-3. Update the `pd.read_csv(...)` path to the location of your dataset.
-4. Install the notebook dependencies if they are not already available:
-
-   ```bash
-   pip install matplotlib seaborn plotly
-   ```
-
-5. Execute the notebook cells in order. The final cells save the selected model, scaler, feature-column list, and fitted `PowerTransformer.pkl`. The dataset is not included, so this artifact must be regenerated locally.
+1. Obtain the original housing dataset and place it at `data/House Price.csv`.
+2. Install the notebook dependencies with `pip install -r requirements.txt`.
+3. Open `Capstone Project 1.ipynb` from the repository root and execute the cells in order. The final cells save the selected model, scaler, feature-column list, and fitted `PowerTransformer.pkl`. The dataset is not included, so this artifact must be regenerated locally.
 
 The notebook and app should use the same preprocessing logic and feature order.
 
