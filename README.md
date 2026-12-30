@@ -17,7 +17,7 @@ The project uses a structured housing dataset with property attributes such as:
 
 The target variable in the notebook is `TARGET(PRICE_IN_LACS)`, representing property price in lakhs.
 
-**Dataset note:** The source CSV (`House Price.csv`) is not included in this repository. The notebook currently references a local Windows file path. You will need to obtain the dataset separately and update the path before rerunning the analysis.
+**Dataset note:** The source CSV (`House Price.csv`) is not included in this repository. Obtain the dataset separately and place it at `data/House Price.csv`; the notebook now resolves this location relative to the repository and saves all model artifacts beside `app.py`.
 
 ## Project Workflow
 
