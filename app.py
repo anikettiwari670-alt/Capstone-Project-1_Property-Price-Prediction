@@ -14,6 +14,7 @@ TRANSFORMER_PATH = APP_DIR / "PowerTransformer.pkl"
 st.set_page_config(page_title="Property Price Predictor", page_icon="🏠", layout="wide")
 st.title("🏠 Property Price Predictor")
 st.write("Estimate a property price using the features and preprocessing used in the training notebook.")
+st.info("This is a model estimate, not a formal valuation, appraisal, or property-market quote.")
 
 @st.cache_resource
 def load_artifacts():
